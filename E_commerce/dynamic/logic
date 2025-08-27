@@ -1,0 +1,6 @@
+const applyDynamicPricing = (product, visitCount) => {
+  if (visitCount >= 3) {
+    product.price = product.price * 1.05; 
+  }
+  return product;
+};
